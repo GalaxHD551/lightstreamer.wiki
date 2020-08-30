@@ -1,7 +1,7 @@
 ## Here the list of all usable functions
 
 ### Functions used by all lights types
-- CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
+- [CreateLight](https://github.com/GalaxHD551/lightstreamer/wiki/CreateLight)
 - SetLightAttached(lightid, attachtype, attachid[, x, y, z, rx, ry, rz, SocketName])
 - DestroyLight(lightid)
 - IsValidLight(lightid)
