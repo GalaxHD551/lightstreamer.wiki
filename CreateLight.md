@@ -3,7 +3,7 @@ This function creates a light at a desired location. See [light type](https://gi
 
 ## Syntax
 ```Lua
-CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
+lr.CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
 ```
 
 ### Parameters
