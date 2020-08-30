@@ -10,7 +10,6 @@ lr.SetLightDetached(lightid)
 - **lightid**
 
   The light identifier.
-- **radius**
 
 ### Return Value
 - Returns **true** on success.
