@@ -7,3 +7,5 @@
 
 You can learn more about the differents light type by visiting the [Unreal Documentation](https://docs.unrealengine.com/en-US/Engine/Rendering/LightingAndShadows/LightTypes/index.html).
 
+See an exemple of utilisation [here](https://github.com/GalaxHD551/lightstreamer/wiki/CreateLight#exemple)
+
