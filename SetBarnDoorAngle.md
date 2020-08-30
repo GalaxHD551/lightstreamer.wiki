@@ -1,5 +1,5 @@
 ## Description
-The angle of the barn door attached to the Rect Light.
+Set the angle of the barn door attached to the Rect Light.
 
 ## Syntax
 ```Lua
