@@ -1,5 +1,5 @@
 ## Description
-Detach an already attached object.
+Detach an already attached light.
 
 ## Syntax
 ```Lua
