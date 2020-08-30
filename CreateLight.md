@@ -21,13 +21,13 @@ CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
   Z coordinate
 - rx (optional)
 
-  The rotation X axis
+  the rotation X axis
 - ry (optional)
 
-  The rotation Y axis
+  the rotation Y axis
 - rz (optional)
 
-  The rotation Z axis
+  the rotation Z axis
 - color (optional)
 
   the color as an integer
@@ -37,3 +37,17 @@ CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
 - streamradius
 
   the radius where the light will be streamed for the player
+### Return Value
+- Returns an identifier to the new light. false on error.
+
+## Exemple
+```Lua
+lr = ImportPackage("lightstreamer")
+
+function cmd_light(player)
+	local x, y, z = GetPlayerLocation(player)
+        lightid = lr.CreateLight("POINTLIGHT", x, y, z)
+	
+end
+AddCommand("light", cmd_light)
+```
