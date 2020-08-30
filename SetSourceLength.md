@@ -24,7 +24,7 @@ lr = ImportPackage("lightstreamer")
 
 function OnPackageStart()
 	local light = lr.CreateLight("SPOTLIGHT", 126016.046875, 81475.203125, 1550.0)
-        SetSourceLength(lightid, 300)
+        SetSourceLength(light, 300)
 end
 AddEvent("OnPackageStart", OnPackageStart)
 ```
