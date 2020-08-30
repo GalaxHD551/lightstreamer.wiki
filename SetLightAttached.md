@@ -4,7 +4,7 @@ Attaches a light to another entity.
 
 ## Syntax
 ```Lua
-SetLightAttached(lightid, attachtype, attachid[, x, y, z, rx, ry, rz, SocketName])
+lr.SetLightAttached(lightid, attachtype, attachid[, x, y, z, rx, ry, rz, SocketName])
 ```
 
 ### Parameters
