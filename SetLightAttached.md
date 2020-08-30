@@ -1,6 +1,6 @@
 
 ## Description
-Attaches an object to another entity.
+Attaches a light to another entity.
 
 ## Syntax
 ```Lua
