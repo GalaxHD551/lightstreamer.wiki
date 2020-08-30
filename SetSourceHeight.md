@@ -24,8 +24,6 @@ lr.SetSourceHeight(lightid, height)
 lr = ImportPackage("lightstreamer")
 
 function OnPackageStart()
-	local door = CreateDoor(1, 126016.046875, 81475.203125, 1550.0, 30)
-	local x, y, z = GetDoorLocation(door)
 	local light = lr.CreateLight("RECTLIGHT", x, y, z + 50)
 	lr.SetSourceHeight(light, 100)
 end
