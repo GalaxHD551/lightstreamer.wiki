@@ -12,28 +12,28 @@ CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
   The [light type](https://github.com/GalaxHD551/lightstreamer/wiki/Light-type) for which light to spawn.
 - x
 
-X coordinate
+  X coordinate
 - y
 
-Y coordinate
+  Y coordinate
 - z
 
-Z coordinate
+  Z coordinate
 - rx (optional)
 
-The rotation X axis
+  The rotation X axis
 - ry (optional)
 
-The rotation Y axis
+  The rotation Y axis
 - rz (optional)
 
-The rotation Z axis
+  The rotation Z axis
 - color (optional)
 
-the color as an integer
+  the color as an integer
 - intensity (optional)
 
-the light intensity in integer
+  the light intensity in integer
 - streamradius
 
-the radius where the light will be streamed for the player
+  the radius where the light will be streamed for the player
