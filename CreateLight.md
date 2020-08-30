@@ -10,7 +10,7 @@ SetLightAttached(lightid, attachtype, attachid[, x, y, z, rx, ry, rz, SocketName
 - **lightid**
 
   The light identifier from [CreateLight](https://github.com/GalaxHD551/lightstreamer/wiki/CreateLight).
--**attachid**
+- **attachid**
   The identifier of the other entity you want to attach to.
 
 - **x**
@@ -45,7 +45,7 @@ lr = ImportPackage("lightstreamer")
 function cmd_light(player)
 	local x, y, z = GetPlayerLocation(player)
         lightid = lr.CreateLight("POINTLIGHT", x, y, z)
-        lr.lr.SetLightAttached(lightid, ATTACH_PLAYER, player, -20, 0, -10, 90)
+        lr.SetLightAttached(lightid, ATTACH_PLAYER, player, -20, 0, -10, 90)
 	
 end
 AddCommand("light", cmd_light)
