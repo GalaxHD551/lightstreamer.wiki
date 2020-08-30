@@ -11,6 +11,7 @@ lr.SetIntensityUnits(lightid, ELightUnits)
 
   The light identifier.
 - **ELightUnits**
+
   The units to apply. Can be **Unitless**, **Candelas**, **Lumens**.
 
 ### Return Value
