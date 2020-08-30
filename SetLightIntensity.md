@@ -1,5 +1,5 @@
 ## Description
-Set the light intensity of the light
+Set the intensity of the light
 
 ## Syntax
 ```Lua
