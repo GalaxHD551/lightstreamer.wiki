@@ -20,7 +20,7 @@ lr.SetLightStreamRadius(lightid, radius)
 
 ### Note
 - A stream radius higher than **12000.0** could make some error in the server logs, you have to increase the streaming distance for object in the **server_config.json**.
-- **13000.0** is the max stream radius allowed for lighting, beyon this limit the game will not show the light.
+- **13000.0** is the max stream radius allowed for lighting, beyond this limit the game will not show the light.
 
 ## Exemple
 ```Lua
