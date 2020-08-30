@@ -3,7 +3,7 @@ Detach an already attached object.
 
 ## Syntax
 ```Lua
-lr.SetLightAttenuationRadius(lightid, radius)
+lr.SetLightDetached(lightid)
 ```
 
 ### Parameters
