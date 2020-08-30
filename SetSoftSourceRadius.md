@@ -24,7 +24,7 @@ lr.SetSoftSourceRadius(lightid, radius)
 lr = ImportPackage("lightstreamer")
 
 function OnPackageStart()
-	local light = lr.CreateLight("SPOTLIGHT", 126016.046875, 81475.203125, 1550.0)
+	local light = lr.CreateLight("POINTLIGHT", 126016.046875, 81475.203125, 1550.0)
 	SetSoftSourceRadius(light, 80)
 end
 AddEvent("OnPackageStart", OnPackageStart)
