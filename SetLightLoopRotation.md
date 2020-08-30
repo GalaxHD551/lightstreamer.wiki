@@ -19,7 +19,7 @@ lr.SetLightLoopRotation(lightid, xAxis, yAxis, zAxis[, interval])
 - **zAxis**
 
   The Z rotation to reach.
-- **interval (optionnal)**
+- **interval (optional)**
 
   Interval in milliseconds.
 
