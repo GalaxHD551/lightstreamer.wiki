@@ -24,7 +24,7 @@ lr = ImportPackage("lightstreamer")
 function cmd_light(player)
 	local x, y, z = GetPlayerLocation(player)
         lightid = lr.CreateLight("POINTLIGHT", x, y, z)
-        lr.SetIntensityUnits(lightid, Candelas)
+        lr.SetIntensityUnits(lightid, 2000)
 	
 end
 AddCommand("light", cmd_light)
