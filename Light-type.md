@@ -1,6 +1,6 @@
 # Light Type
 
-3 Lights type are available,
+## 3 Lights type are available
 - The pointlight used as "POINTLIGHT" in your code
 - The spotlight used as "SPOTLIGHT" in your code
 - The rectlight  used as "RECTLIGHT" in your code
