@@ -18,8 +18,6 @@ lr.SetLightDetached(lightid)
 ```Lua
 lr = ImportPackage("lightstreamer")
 
-lr = ImportPackage("lightstreamer")
-
 function cmd_detachlight(player, lightid)
         if lightid == nil then return end
         if lr.IsAttachedLight(lightid) then
