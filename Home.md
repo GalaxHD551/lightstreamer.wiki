@@ -1,6 +1,10 @@
-Welcome to the lightstreamer wiki!
+Serverside streamed lights.
 
-Here, you will find some additionals information about the package, like functions and codes exemple.
+This package allows you to add an unlimited amount of lights in the game world.
+
+See here an exemple of utilisation : https://www.youtube.com/watch?v=CKusuBYyBPE&feature=youtu.be
+
+Here, you will find informations about the package, like functions and codes exemple.
 
 # Table of content
 ## [Import package](https://dev.playonset.com/wiki/ImportPackage)
