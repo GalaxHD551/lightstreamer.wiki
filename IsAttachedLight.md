@@ -22,7 +22,7 @@ function cmd_detachlight(player, lightid)
         if lightid == nil then return end
         if lr.IsAttachedLight(lightid) then
 		lr.SetLightDetached(lightid)
-		AddPlayerChat(player, "The attenuation radius has been improved")
+		AddPlayerChat(player, "light has been detached")
 	end	
 end
 AddCommand("light", cmd_detachlight)
