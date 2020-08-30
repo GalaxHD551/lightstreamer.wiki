@@ -1,5 +1,5 @@
 ## Description
-This function creates a light at a desired location. See link for a list of usable light type.
+This function creates a light at a desired location. See [light type](https://github.com/GalaxHD551/lightstreamer/wiki/Light-type) for a list of usable light type.
 
 ## Syntax
 ```Lua
@@ -8,7 +8,8 @@ CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
 
 ### Parameters
 - lighttype
-The lighttype for which light to spawn.
+
+The [light type](https://github.com/GalaxHD551/lightstreamer/wiki/Light-type) for which light to spawn.
 - x
 X coordinate
 - y
