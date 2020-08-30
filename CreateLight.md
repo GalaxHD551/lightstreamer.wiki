@@ -1,42 +1,44 @@
 ## Description
-Attaches an object to another entity.
+This function creates a light at a desired location. See [light type](https://github.com/GalaxHD551/lightstreamer/wiki/Light-type) for a list of usable light type.
 
 ## Syntax
 ```Lua
-SetLightAttached(lightid, attachtype, attachid[, x, y, z, rx, ry, rz, SocketName])
+CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
 ```
 
 ### Parameters
-- **lightid**
+- **lighttype**
 
-  The light identifier from [CreateLight](https://github.com/GalaxHD551/lightstreamer/wiki/CreateLight).
-- **attachid**
-  The identifier of the other entity you want to attach to.
-
+  The [light type](https://github.com/GalaxHD551/lightstreamer/wiki/Light-type) for which light to spawn.
 - **x**
 
-  Relative X location.
+  X coordinate
 - **y**
 
-  Relative Y location.
+  Y coordinate
 - **z**
 
-  Relative Z location.
+  Z coordinate
 - **rx (optional)**
 
-  Relative pitch rotation.
+  the rotation X axis
 - **ry (optional)**
 
-  Relative yaw rotation.
+  the rotation Y axis
 - **rz (optional)**
 
-  Relative roll rotation.
-- **SocketName (optional)**
+  the rotation Z axis
+- **color (optional)**
 
-  Socket where to attach to [PlayerBones](https://dev.playonset.com/wiki/PlayerBones) or [VehiclesBones](https://dev.playonset.com/wiki/VehicleBones) . Can be empty.
+  the color as an integer
+- **intensity (optional)**
 
+  the light intensity in integer
+- **streamradius (optional)**
+
+  the radius where the light will be streamed for the player
 ### Return Value
-- Returns true on success, false on error.
+- Returns an identifier to the new light. false on error.
 
 ## Exemple
 ```Lua
@@ -45,7 +47,6 @@ lr = ImportPackage("lightstreamer")
 function cmd_light(player)
 	local x, y, z = GetPlayerLocation(player)
         lightid = lr.CreateLight("POINTLIGHT", x, y, z)
-        lr.SetLightAttached(lightid, ATTACH_PLAYER, player, -20, 0, -10, 90)
 	
 end
 AddCommand("light", cmd_light)
