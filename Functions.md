@@ -1,6 +1,6 @@
 ## Here the list of all usable functions
 
-### Funcions used by all lights types
+### Functions used by all lights types
 - CreateLight(lighttype, x, y, z[, rx, ry, rz, color, intensity, streamradius])
 - SetLightAttached(lightid, attachtype, attachid[, x, y, z, rx, ry, rz, SocketName])
 - DestroyLight(lightid)
