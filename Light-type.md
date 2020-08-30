@@ -5,7 +5,7 @@
 - The spotlight used as "SPOTLIGHT" in your code
 - The rectlight  used as "RECTLIGHT" in your code
 
-
+#Documentation
 - [Point light overview](https://docs.unrealengine.com/en-US/Resources/ContentExamples/Lighting/1_1/index.html)
 - [Point light basics](https://docs.unrealengine.com/en-US/Engine/Rendering/LightingAndShadows/LightTypes/Point/index.html)
 
