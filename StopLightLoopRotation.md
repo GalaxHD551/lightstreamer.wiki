@@ -21,7 +21,7 @@ lr = ImportPackage("lightstreamer")
 function cmd_stoprotate(player, lightid)
         if lightid == nil then return end
         StopLightLoopRotation(lightid)
-	AddPlayerChat(player, "rotation has been stop for these light.")
+	AddPlayerChat(player, "rotation has been stoped for these light.")
 end
 AddCommand("light", cmd_stoprotate)
 ```
