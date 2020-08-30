@@ -1,9 +1,9 @@
 ## Description
-Sets the light to rotate at some point in the given axis.
+Sets the light to rotate at some point in the given axis in each interval.
 
 ## Syntax
 ```Lua
-lr.SetLightLoopRotation(lightid, xAxis, yAxis, zAxis[, speed])
+lr.SetLightLoopRotation(lightid, xAxis, yAxis, zAxis[, interval])
 ```
 
 ### Parameters
@@ -19,6 +19,9 @@ lr.SetLightLoopRotation(lightid, xAxis, yAxis, zAxis[, speed])
 - **zAxis**
 
   The Z rotation to reach.
+- **interval**
+
+  Interval in milliseconds.
 
 ### Return Value
 - Returns **true** on success.
