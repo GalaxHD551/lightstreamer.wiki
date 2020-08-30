@@ -3,3 +3,4 @@ Here, you will find some additionals information about the package, like functio
 
 ### Table of content
 - [Light type](https://github.com/GalaxHD551/lightstreamer/wiki/Light-type)
+- [Functions](https://github.com/GalaxHD551/lightstreamer/wiki/Functions)
