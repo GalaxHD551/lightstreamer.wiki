@@ -18,10 +18,10 @@ lr.StopLightLoopRotation(lightid)
 ```Lua
 lr = ImportPackage("lightstreamer")
 
-function cmd_stopflash(player, lightid)
+function cmd_stoprotate(player, lightid)
         if lightid == nil then return end
         StopLightLoopRotation(lightid)
-	AddPlayerChat(player, "flash has been stop for these light.")
+	AddPlayerChat(player, "rotation has been stop for these light.")
 end
-AddCommand("light", cmd_stopflash)
+AddCommand("light", cmd_stoprotate)
 ```
