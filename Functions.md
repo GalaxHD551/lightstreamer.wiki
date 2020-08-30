@@ -19,7 +19,7 @@
 - [IsAttachedLight](https://github.com/GalaxHD551/lightstreamer/wiki/IsAttachedLight)
 - [SetLightDetached](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightDetached)
 
-#### Customs functions
+### Customs functions
 - [SetLightRandomLoopColor](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightRandomLoopColor)
 - [StopLightRandomLoopColor](https://github.com/GalaxHD551/lightstreamer/wiki/StopLightRandomLoopColor)
 - [SetLightLoopRotation](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightLoopRotation)
