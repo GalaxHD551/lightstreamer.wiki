@@ -13,7 +13,7 @@ lr.SetLightFalloffExponent(lightid, exponent)
   The light identifier.
 - **exponent**
 
-  The exponent as a float value.
+  The exponent as a number value.
 
 
 ### Return Value
