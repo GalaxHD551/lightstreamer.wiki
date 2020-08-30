@@ -23,7 +23,9 @@ lr.SetBarnDoorAngle(lightid, angle)
 lr = ImportPackage("lightstreamer")
 
 function OnPackageStart()
-	local light = lr.CreateLight("SPOTLIGHT", 126016.046875, 81475.203125, 1550.0)
+	local door = CreateDoor(1, 126016.046875, 81475.203125, 1550.0, 30)
+	local x, y, z = GetDoorLocation(door)
+	local light = lr.CreateLight("RECTLIGHT", x, y, z + 50)
 	lr.SetBarnDoorAngle(lightid, 30)
 end
 AddEvent("OnPackageStart", OnPackageStart)
