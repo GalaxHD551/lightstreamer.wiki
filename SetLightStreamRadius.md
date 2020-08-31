@@ -19,7 +19,7 @@ lr.SetLightStreamRadius(lightid, radius)
 
 
 ### Return Value
-- Returns true on success.
+- Returns **true** on success.
 
 ## Exemple
 ```Lua
