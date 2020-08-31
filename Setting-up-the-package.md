@@ -22,7 +22,9 @@ lr = ImportPackage("lightstreamer")
 ```
 
 Now, you can use all functions in the lightstreamer package, all you need to do is putting `lr.` before each lightstreamer functions. like :
-```LUAlr.CreateLight("POINTLIGHT", x, y, z)```
+```LUA
+lr.CreateLight("POINTLIGHT", x, y, z)
+```
 
 If you start you server and getting an error like:
 
