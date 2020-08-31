@@ -1,8 +1,8 @@
-### The package directory
+## The package directory
 
 Once you downloaded the package, you need to put it in your **OnsetServer** directory, in the **package** directory.
 
-### Modifying the server config
+## Modifying the server config
 
 So now you will need to modify your **server_config.json**
 
@@ -17,7 +17,7 @@ See an exemple here :
 	],
 ```
 
-### Importing the package
+## Importing the package
 
 After this, you have to import the lightstreamer into the package you are going to use
 
@@ -27,14 +27,14 @@ Go into your lua file, and put the following code in the top of your file
 lr = ImportPackage("lightstreamer")
 ```
 
-### Utilisation
+## Utilisation
 
 Now, you can use all functions in the lightstreamer package, all you need to do is putting `lr.` before each lightstreamer functions. like :
 ```LUA
 lr.CreateLight("POINTLIGHT", x, y, z)
 ```
 
-### Error resolution
+## Error resolution
 
 If you start you server and getting an error like:
 
