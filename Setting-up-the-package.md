@@ -42,4 +42,6 @@ If you start you server and getting an error like:
 
 That's mean in most case that the lighstreamer package failed to launch. Check this page again and make sure you have done corretly all what is here.
 
+## For finish
+
 If you don't get any errors you should be good using the lighstreamer package now. Take a look to the others pages on the wiki to know all the usable functions.
