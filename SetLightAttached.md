@@ -11,10 +11,12 @@ lr.SetLightAttached(lightid, attachtype, attachid[, x, y, z, rx, ry, rz, SocketN
 - **lightid**
 
   The light identifier from [CreateLight](https://github.com/GalaxHD551/lightstreamer/wiki/CreateLight).
+- **attachtype**
+
+  The [AttachType](https://dev.playonset.com/wiki/AttachType).
 - **attachid**
 
   The identifier of the other entity you want to attach to.
-
 - **x**
 
   Relative X location.
