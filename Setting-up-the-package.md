@@ -21,7 +21,7 @@ Go into your lua file, and put the following code in the top of your file
 lr = ImportPackage("lightstreamer")
 ```
 
-Now, you can use all functions in the lightstreamer package, all you need to do is putting `lr.` before each lightstreamer functions.
+Now, you can use all functions in the lightstreamer package, all you need to do is putting `lr.` before each lightstreamer functions. like :`lr.CreateLight("POINTLIGHT", x, y, z)`
 
 If you start you server and getting an error like:
 
