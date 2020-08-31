@@ -1,6 +1,6 @@
 - ## [Home](https://github.com/GalaxHD551/lightstreamer/wiki)
 
-- ### [Changelog](https://github.com/GalaxHD551/lightstreamer/wiki/Changelog)
+- ### [Changelog](https://github.com/GalaxHD551/lightstreamer/releases)
 
 - ### [Import package](https://dev.playonset.com/wiki/ImportPackage)
 
