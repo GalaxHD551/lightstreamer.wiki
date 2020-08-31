@@ -35,6 +35,9 @@
 
 ### Spotlight functions
 - [SetOuterConeAngle](https://github.com/GalaxHD551/lightstreamer/wiki/SetOuterConeAngle)
+- [SetLightFalloffExponent](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightFalloffExponent)
+- [SetSourceLength](https://github.com/GalaxHD551/lightstreamer/wiki/SetSourceLength)
+- [SetSourceRadius](https://github.com/GalaxHD551/lightstreamer/wiki/SetSourceRadius)
 
 ### RectLight functions
 - [SetBarnDoorAngle](https://github.com/GalaxHD551/lightstreamer/wiki/SetBarnDoorAngle)
