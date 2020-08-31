@@ -19,17 +19,9 @@
 - [IsAttachedLight](https://github.com/GalaxHD551/lightstreamer/wiki/IsAttachedLight)
 - [SetLightDetached](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightDetached)
 
-### Customs functions
-- [SetLightRandomLoopColor](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightRandomLoopColor)
-- [StopLightRandomLoopColor](https://github.com/GalaxHD551/lightstreamer/wiki/StopLightRandomLoopColor)
-- [SetLightLoopRotation](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightLoopRotation)
-- [StopLightLoopRotation](https://github.com/GalaxHD551/lightstreamer/wiki/StopLightLoopRotation)
-- [SetLightFlash](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightFlash)
-- [StopLightFlash](https://github.com/GalaxHD551/lightstreamer/wiki/StopLightFlash)
-
 ### Pointlight functions
-- [SetLightFalloffExponent](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightFalloffExponent)
 - [SetSoftSourceRadius](https://github.com/GalaxHD551/lightstreamer/wiki/SetSoftSourceRadius)
+- [SetLightFalloffExponent](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightFalloffExponent)
 - [SetSourceLength](https://github.com/GalaxHD551/lightstreamer/wiki/SetSourceLength)
 - [SetSourceRadius](https://github.com/GalaxHD551/lightstreamer/wiki/SetSourceRadius)
 
@@ -44,3 +36,11 @@
 - [SetBarnDoorLength](https://github.com/GalaxHD551/lightstreamer/wiki/SetBarnDoorLength)
 - [SetSourceHeight](https://github.com/GalaxHD551/lightstreamer/wiki/SetSourceHeight)
 - [SetSourceWidth](https://github.com/GalaxHD551/lightstreamer/wiki/SetSourceWidth)
+
+### Customs functions
+- [SetLightRandomLoopColor](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightRandomLoopColor)
+- [StopLightRandomLoopColor](https://github.com/GalaxHD551/lightstreamer/wiki/StopLightRandomLoopColor)
+- [SetLightLoopRotation](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightLoopRotation)
+- [StopLightLoopRotation](https://github.com/GalaxHD551/lightstreamer/wiki/StopLightLoopRotation)
+- [SetLightFlash](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightFlash)
+- [StopLightFlash](https://github.com/GalaxHD551/lightstreamer/wiki/StopLightFlash)
