@@ -40,7 +40,7 @@ lr.SetLightAttached(lightid, attachtype, attachid[, x, y, z, rx, ry, rz, SocketN
   Socket where to attach to [PlayerBones](https://dev.playonset.com/wiki/PlayerBones) or [VehiclesBones](https://dev.playonset.com/wiki/VehicleBones) . Can be empty.
 
 ### Return Value
-- Returns true on success, false on error.
+- Returns **true** on success, **false** on error.
 
 ## Exemple
 ```Lua
