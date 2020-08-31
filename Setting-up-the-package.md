@@ -6,7 +6,7 @@ Make sure to put **"lightstreamer"** before the package where your planing to us
 
 See an exemple here : 
 
-```JSON
+```LUA
 "packages": [
 		"lightstreamer",
 		"YourBasePackage"
