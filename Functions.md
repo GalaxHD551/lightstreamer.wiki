@@ -19,6 +19,7 @@
 - [GetAttachedLights](https://github.com/GalaxHD551/lightstreamer/wiki/GetAttachedLights)
 - [IsAttachedLight](https://github.com/GalaxHD551/lightstreamer/wiki/IsAttachedLight)
 - [SetLightDetached](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightDetached)
+- [GetAllLights](https://github.com/GalaxHD551/lightstreamer/wiki/GetAllLights)
 
 ### Pointlight functions
 - [SetSoftSourceRadius](https://github.com/GalaxHD551/lightstreamer/wiki/SetSoftSourceRadius)
