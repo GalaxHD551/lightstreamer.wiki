@@ -2,6 +2,7 @@
 
 ### Functions used by all lights types
 - [CreateLight](https://github.com/GalaxHD551/lightstreamer/wiki/CreateLight)
+- [DuplicateLight](https://github.com/GalaxHD551/lightstreamer/wiki/DuplicateLight)
 - [SetLightAttached](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightAttached)
 - [DestroyLight](https://github.com/GalaxHD551/lightstreamer/wiki/DestroyLight)
 - [IsValidLight](https://github.com/GalaxHD551/lightstreamer/wiki/IsValidLight)
