@@ -6,7 +6,7 @@
 - [SetLightAttached](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightAttached)
 - [DestroyLight](https://github.com/GalaxHD551/lightstreamer/wiki/DestroyLight)
 - [IsValidLight](https://github.com/GalaxHD551/lightstreamer/wiki/IsValidLight)
-- [SetLightIntensity](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightIntensity)
+- [SetLightLightIntensity](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightIntensity)
 - [SetIntensityUnits](https://github.com/GalaxHD551/lightstreamer/wiki/SetIntensityUnits)
 - [SetLightColor](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightColor)
 - [SetLightAttenuationRadius](https://github.com/GalaxHD551/lightstreamer/wiki/SetLightAttenuationRadius)
